@@ -16,13 +16,14 @@ public class Order {
     private static int ORDER_COUNTER;
 
 
-    public Order( Client client, List<Product> products, LocalDateTime orderDate) {
+    public Order( Client client, List<Product> products) {
         this.id = ORDER_COUNTER++;
         this.reference = AppTools.generateOrderReference();
         this.client = client;
         this.products = products;
         this.orderDate = LocalDateTime.now();
     }
+
     public Order(){
         this.id = ORDER_COUNTER++;
         this.reference = AppTools.generateOrderReference();

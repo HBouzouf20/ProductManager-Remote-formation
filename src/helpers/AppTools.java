@@ -9,7 +9,7 @@ public class AppTools {
      * Reference generator method , for Client object
      * @return String
      */
-    public static String generateReference(){
+    public static String generateClientReference(){
         return "CLT-" + faker.number().digits(6);
     }
     /**

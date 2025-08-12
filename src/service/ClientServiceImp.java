@@ -14,7 +14,7 @@ public class ClientServiceImp implements ClientService {
 
     @Override
     public void updateClient(Client client) {
-        Client c = getClient(client.getClientReference()); // retrieve from database
+        Client c = getClient(client.getReference()); // retrieve from database
         if (c != null) {
             c.setName(client.getName());
             c.setAddress(client.getAddress());
@@ -35,7 +35,7 @@ public class ClientServiceImp implements ClientService {
     @Override
     public Client getClient(String reference) {
         for (Client client : clients) {
-            if (client.getClientReference().equals(reference)) {
+            if (client.getReference().equals(reference)) {
                 return client;
             }
         }
